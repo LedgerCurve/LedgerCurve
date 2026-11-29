@@ -15,4 +15,7 @@ How the numbers are sourced and checked: [About & methodology](https://ledgercur
 
 Excel / Google Sheets versions: [ledgercurve.gumroad.com](https://ledgercurve.gumroad.com/)
 
-Source: [LedgerCurve.github.io](https://github.com/LedgerCurve/LedgerCurve.github.io)
+## Open source
+
+- [bond-math](https://github.com/LedgerCurve/bond-math) — fixed-coupon bond pricing and risk in plain JavaScript (price/yield, duration, DV01, convexity), MIT, tested
+- [LedgerCurve.github.io](https://github.com/LedgerCurve/LedgerCurve.github.io) — source of the calculator site
