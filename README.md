@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ledger & Curve
 
-<!--
-**LedgerCurve/LedgerCurve** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free, browser-only tax and finance calculators, updated for 2026 — no sign-up, nothing stored.
 
-Here are some ideas to get you started:
+**Website: https://ledgercurve.github.io/**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Calculator | Who it's for |
+|---|---|
+| [IFTA Fuel Tax Calculator 2026](https://ledgercurve.github.io/ifta-calculator/) — tax due or credit by state, 4Q 2026 rates | US owner-operators and small fleets |
+| [UK Side Hustle Tax Calculator 2026/27](https://ledgercurve.github.io/uk-side-hustle-tax-calculator/) — income tax, Class 4 NI, £1,000 trading allowance | UK employees with side income |
+| [State Corporate Income Tax Calculator 2026](https://ledgercurve.github.io/state-corporate-tax-calculator/) — federal 21% + all 50 states and DC | US C-corporations |
+| [Bond DV01, Duration & Convexity Calculator](https://ledgercurve.github.io/bond-dv01-duration-calculator/) | Finance students and analysts |
+
+How the numbers are sourced and checked: [About & methodology](https://ledgercurve.github.io/about/)
+
+Excel / Google Sheets versions: [ledgercurve.gumroad.com](https://ledgercurve.gumroad.com/)
+
+Source: [LedgerCurve.github.io](https://github.com/LedgerCurve/LedgerCurve.github.io)
