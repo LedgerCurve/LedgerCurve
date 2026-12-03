@@ -17,6 +17,7 @@ Excel / Google Sheets versions: [ledgercurve.gumroad.com](https://ledgercurve.gu
 
 ## Open source
 
+- [ifta-fuel-tax](https://github.com/LedgerCurve/ifta-fuel-tax) — IFTA quarterly fuel tax in plain JavaScript (fleet MPG, taxable gallons, tax due, credits, surcharges, net by state), MIT, tested
 - [bond-math](https://github.com/LedgerCurve/bond-math) — fixed-coupon bond pricing and risk in plain JavaScript (price/yield, duration, DV01, convexity), MIT, tested
 - [uk-side-hustle-tax](https://github.com/LedgerCurve/uk-side-hustle-tax) — UK side hustle tax 2026/27 in plain JavaScript (extra income tax, Class 4 NI, £1,000 trading allowance), MIT, tested
 - [LedgerCurve.github.io](https://github.com/LedgerCurve/LedgerCurve.github.io) — source of the calculator site
