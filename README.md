@@ -6,6 +6,7 @@ Free, browser-only tax and finance calculators, updated for 2026 — no sign-up,
 
 | Calculator | Who it's for |
 |---|---|
+| [UK Take-Home Pay Calculator 2026/27](https://ledgercurve.github.io/uk-take-home-pay-calculator/) — income tax, NI, student loan, monthly pay; England, Wales, NI and Scotland; English / 中文 | UK employees |
 | [IFTA Fuel Tax Calculator 2026](https://ledgercurve.github.io/ifta-calculator/) — tax due or credit by state, 4Q 2026 rates | US owner-operators and small fleets |
 | [UK Side Hustle Tax Calculator 2026/27](https://ledgercurve.github.io/uk-side-hustle-tax-calculator/) — income tax, Class 4 NI, £1,000 trading allowance | UK employees with side income |
 | [State Corporate Income Tax Calculator 2026](https://ledgercurve.github.io/state-corporate-tax-calculator/) — federal 21% + all 50 states and DC | US C-corporations |
